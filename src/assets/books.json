@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Clean Code",
+    "price": 499.0,
+    "publicationDate": "2008-08-01",
+    "description": "Even bad code can function. But if code isn't clean, it can bring a development organization to its knees."
+  },
+  {
+    "id": 2,
+    "title": "Eloquent JavaScript",
+    "price": 399.5,
+    "publicationDate": "2018-12-04",
+    "description": "A modern introduction to programming, covering JavaScript with examples and exercises."
+  },
+  {
+    "id": 3,
+    "title": "You Don't Know JS Yet",
+    "price": 349.99,
+    "publicationDate": "2020-01-28",
+    "description": "A deep dive into the core mechanisms of the JavaScript language."
+  },
+  {
+    "id": 4,
+    "title": "Design Patterns: Elements of Reusable Object-Oriented Software",
+    "price": 599.0,
+    "publicationDate": "1994-10-31",
+    "description": "The classic book describing reusable software design patterns."
+  },
+  {
+    "id": 5,
+    "title": "The Pragmatic Programmer",
+    "price": 450.0,
+    "publicationDate": "1999-10-30",
+    "description": "Your journey to mastery, full of tips and practices for pragmatic software development."
+  },
+  {
+    "id": 6,
+    "title": "Introduction to Algorithms",
+    "price": 799.0,
+    "publicationDate": "2009-07-31",
+    "description": "Comprehensive textbook on algorithms, commonly known as CLRS."
+  },
+  {
+    "id": 7,
+    "title": "Head First Design Patterns",
+    "price": 425.5,
+    "publicationDate": "2004-10-25",
+    "description": "A brain-friendly guide to design patterns with practical examples."
+  },
+  {
+    "id": 8,
+    "title": "Refactoring: Improving the Design of Existing Code",
+    "price": 520.0,
+    "publicationDate": "1999-07-08",
+    "description": "Martin Fowler explains how to refactor code safely and effectively."
+  },
+  {
+    "id": 9,
+    "title": "Effective Java",
+    "price": 575.0,
+    "publicationDate": "2018-01-06",
+    "description": "A guide to best practices for writing robust, maintainable Java programs."
+  },
+  {
+    "id": 10,
+    "title": "Angular in Action",
+    "price": 499.0,
+    "publicationDate": "2018-04-05",
+    "description": "Hands-on guide to building Angular applications with real-world examples."
+  }
+]

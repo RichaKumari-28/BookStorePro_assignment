@@ -1,0 +1,9 @@
+<div class="card">
+  <h3>{{ book.title | uppercase }}</h3>
+  <p><strong>Price:</strong> 
+    <span class="old">{{ book.price | currency:'INR' }}</span> → 
+    <span class="new">{{ book.price | discount:10 | currency:'INR' }}</span>
+  </p>
+  <p><strong>Published:</strong> {{ book.publicationDate | date:'longDate' }}</p>
+  <p><strong>Description:</strong> {{ book.description | slice:0:100 }}...</p>
+</div>

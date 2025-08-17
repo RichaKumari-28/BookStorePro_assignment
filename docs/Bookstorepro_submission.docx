@@ -1,0 +1,63 @@
+Book Store Pro – Submission Document
+
+How Observables were implemented??
+
+Two approaches were shown:
+
+1. Manual Subscribe:
+In books.ts, the component subscribes to dataService.getBooks() inside ngOnInit() and assigns the data to a local array (this.books = data;).
+
+
+2. Async Pipe:
+In the template (books.html), the books$ Observable is directly bound using the | async pipe, which auto-subscribes/unsubscribes.
+
+---
+
+Which pipes were used and why??
+
+Built-in Pipes:
+
+1. uppercase → To display book titles in capital letters.
+
+2. currency → To format book prices with currency symbols.
+
+3. date → To format publication dates.
+
+4. slice → To show only a part of the description.
+
+Custom Pipe:
+
+DiscountPipe → Applies a discount to the original book price.
+
+//Other Features;
+
+Parent–Child Communication:
+Implemented BookCardComponent and passed data from BooksComponent to BookCardComponent using @Input.
+
+AuthInterceptor:
+Added a dummy Authorization header to all HTTP requests.
+
+Styling:
+Basic CSS applied for card layout, spacing, and borders in books.css and book-card.css.
+
+---
+
+📌 Final Deliverables Checklist
+
+✅ DataService implemented
+
+✅ AuthInterceptor adds header
+
+✅ Built-in pipes used
+
+✅ Custom pipe implemented
+
+✅ Manual subscribe + async pipe
+
+✅ Unsubscribe in ngOnDestroy
+
+✅ Parent–child communication
+
+✅ Styling applied
+
+✅ App runs without errors

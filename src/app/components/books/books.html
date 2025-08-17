@@ -1,0 +1,9 @@
+<h2>Book List (Manual Subscribe)</h2>
+<div class="books-list">
+  <app-book-card *ngFor="let b of books" [book]="b"></app-book-card>
+</div>
+
+<h2>Book List (Async Pipe)</h2>
+<div class="books-list">
+  <app-book-card *ngFor="let b of books$ | async" [book]="b"></app-book-card>
+</div>
